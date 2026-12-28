@@ -13,13 +13,13 @@ def read_payloads(file_path):
 def send_request(payload):
     base_url = "https://www.envolvevision.com/search.html"
     headers = {
-        "Host": "www.envolvevision.com",
-        "Cookie": "AMCV_E264EA7B5444D3850A4C98A1%40AdobeOrg=179643557%7CMCIDTS%7C20245%7CMCMID%7C00699372829790647144421218223817179583%7CMCAID%7CNONE%7CMCOPTOUT-1749114662s%7CNONE%7CvVersion%7C5.5.0; s_gpv=envolvevision|home; AMCVS_E264EA7B5444D3850A4C98A1%40AdobeOrg=1",
+        "Host": "www.bebas.com",
+        "Cookie": "",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.5",
         "Accept-Encoding": "gzip, deflate, br",
-        "Referer": "https://www.envolvevision.com/",
+        "Referer": "https://www.bebas.com/",
         "Dnt": "1",
         "Upgrade-Insecure-Requests": "1",
         "Sec-Fetch-Dest": "document",
