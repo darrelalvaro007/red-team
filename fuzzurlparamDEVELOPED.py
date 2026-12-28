@@ -3,17 +3,17 @@ import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 # Konfigurasi
-BASE_URL = "https://maps.googleapis.com/maps/api/js/GeocodeService.Search"
+BASE_URL = ""
 API_KEY = ""
 TOKEN = "124421"
 HEADERS = {
     "User-Agent": "Mozilla/5.0",
-    "Referer": "https://visionbenefits.envolvehealth.com/",
+    "Referer": "",
     "Accept": "*/*"
 }
 
 # Membaca payload dari file
-def load_payloads(filename="C:\\Users\\Darel\\dirbuster\\directory-list-2.3-medium.txt"):
+def load_payloads(filename="C:\\Users\\Darel\\dirbuster\\directory-list-2.3-medium.txt"): #contoh file path saya
     with open(filename, "r", encoding="utf-8", errors="ignore") as file:
         return [line.strip() for line in file if line.strip()]
 
