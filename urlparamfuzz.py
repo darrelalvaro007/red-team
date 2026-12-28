@@ -11,7 +11,7 @@ def read_payloads(file_path):
     return []
 
 def send_request(payload):
-    base_url = "https://www.envolvevision.com/search.html"
+    base_url = ""
     headers = {
         "Host": "www.bebas.com",
         "Cookie": "",
