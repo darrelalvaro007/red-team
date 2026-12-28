@@ -30,8 +30,8 @@ def fuzz_password(url, payloads, fixed_username):
             print(f"[!] Error PASS='{pwd}': {e}")
 
 def main():
-    url = "https://visionbenefits.envolvehealth.com/logon.aspx"
-    payload_file = "C:\\Users\\Darel\\dalfox\\payload.txt"
+    url = "https://target"
+    payload_file = "payload.txt"
     fixed_username = "admin"  # ← Ganti sesuai target
 
     payloads = read_payloads(payload_file)
