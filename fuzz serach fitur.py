@@ -23,7 +23,7 @@ def idor_fuzzing(base_url, parameter, value_length):
         print("\nNo successful URLs found.")
 
 if __name__ == "__main__":
-    base_url = "https://www.nba.com/stats/quicklinks"
+    base_url = ""
     parameter = "TeamID"
     value_length = 10
 
