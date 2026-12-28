@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 # Konfigurasi
 BASE_URL = "https://maps.googleapis.com/maps/api/js/GeocodeService.Search"
-API_KEY = "AIzaSyDcPXUg7QkPnzJnKigEOz_umPARE8-fZfQ"
+API_KEY = ""
 TOKEN = "124421"
 HEADERS = {
     "User-Agent": "Mozilla/5.0",
