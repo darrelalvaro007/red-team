@@ -32,8 +32,8 @@ def fuzz_login(url, payloads):
                 print(f"[!] Error USER='{user}' PASS='{pwd}': {e}")
 
 def main():
-    url = "https://visionbenefits.envolvehealth.com/logon.aspx"
-    payload_file = "C:\\Users\\Darel\\dalfox\\payload.txt"
+    url = "https://target"
+    payload_file = "C:\payload.txt"
 
     payloads = read_payloads(payload_file)
     if not payloads:
