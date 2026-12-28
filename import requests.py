@@ -1,18 +1,18 @@
 import requests
 
 # Konfigurasi URL dasar
-BASE_URL = "https://www.klikindomaret.com/_next/data/z48XasEzZYRKTbXpAgoWY/xpress/category/kebutuhan-rumah.json"
+BASE_URL = "https://"
 
 # Header dan cookie dari request asli
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
     "Accept": "*/*",
-    "Referer": "https://www.klikindomaret.com/",
+    "Referer": "https://",
     "X-Nextjs-Data": "1"
 }
 
 COOKIES = {
-    "cf_clearance": "Tb8wKUCm5sTtKq1_2QbdwHF_szoy9n23AsCcwsKpgFQ-1754973220-1.2.1.1-2lfE49JNk8HVLC.ykfNGMECEue6AWq1a4WoJHOEjT27kkWE6Wwl07jfhrssgXI1YzfX.tuOqWyxS_5amxtVEVoKlT1jrWkCbggJj.ObuqLdGARmrEPK7G6ik4ViPTGqKG7xszpivOrrToDs0BQd7IyKpxDmEwOhN5WeJzCCncC81vPMrjm89Ot6.CakXeXWYyf0iIgYg84R98ECw2i1keKH7IbLtfsgB_m50KavCzXo"
+    "cf_clearance": ""
 }
 
 # Fungsi membaca payload dari file
